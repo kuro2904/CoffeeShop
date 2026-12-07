@@ -29,6 +29,14 @@ Font-end: <br>
     <li> Data Store</li>
   </ul>
 
+## Running the back-end
+
+The back-end reads the database password and the JWT signing key from environment variables, so no secrets are stored in the repository.
+
+1. Create the MySQL database `coffee_shop`.
+2. In `Back-end/Coffee-Shop`, copy `.env.example` to `.env` and fill in `DB_PASSWORD` and `JWT_SECRET` (at least 32 bytes, e.g. `openssl rand -base64 48`). You can also set them as environment variables instead.
+3. Run `./mvnw spring-boot:run`.
+
 Sign In Screen
 
 ![Screenshot 2024-08-07 053540](https://github.com/user-attachments/assets/f9e9e0b8-5775-450c-a1e1-da87abc04237)

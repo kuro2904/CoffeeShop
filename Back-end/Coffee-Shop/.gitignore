@@ -37,3 +37,6 @@ build/
 # Images
 
 ./images
+
+### Local secrets ###
+.env
